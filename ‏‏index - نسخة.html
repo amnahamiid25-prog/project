@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>chocoVelvet - شوكولاتة فاخرة</title>
+  <meta name="description" content="chocoVelvet - متجر شوكولاتة. تشكيلة شوكولاتة داكنة، بالحليب، بيضاء، وبوكسات الهدايا. اطلب الآن عبر النموذج." />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>chocoVelvet</h1>
+    <p>شوكولاتة فاخرة - طعم يذوب في الفم</p>
+
+    <!-- Navigation (رابطات افتراضية، يمكن تعديلها لاحقاً) -->
+    <nav aria-label="القائمة الرئيسية">
+      <ul>
+        <li><a href="#products">المنتجات</a></li>
+        <li><a href="#order">اطلب الآن</a></li>
+        <li><a href="#about">من نحن</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Section: Hero (صورة افتراضية) -->
+    <section id="hero" aria-label="صورة رئيسية">
+      <h2>أفضل أنواع الشوكولاتة</h2>
+      <p>تشكيلة من الشوكولاتة المصنوعة من أجود حبوب الكاكاو.</p>
+      <!-- ضع صورة في المجلد images/hero.jpg أو عدل المسار -->
+      <img src="images/hero.jpg" alt="قطعة شوكولاتة فاخرة على خلفية داكنة" width="600" height="300" />
+    </section>
+
+    <!-- Section: Products -->
+    <section id="products" aria-labelledby="products-heading">
+      <h2 id="products-heading">منتجاتنا</h2>
+
+      <!-- منتج 1 -->
+      <article aria-labelledby="p1-title">
+        <h3 id="p1-title">شوكولاتة داكنة 70%</h3>
+        <img src="images/dark70.jpg" alt="لوح شوكولاتة داكنة" width="300" height="200" />
+        <p>لوح شوكولاتة داكنة بطعم غني ومركّز - 70% كاكاو.</p>
+        <p>السعر: 6.00 د.إ (مثال)</p>
+      </article>
+
+      <!-- منتج 2 -->
+      <article aria-labelledby="p2-title">
+        <h3 id="p2-title">شوكولاتة بالحليب</h3>
+        <img src="images/milk.jpg" alt="شوكولاتة بالحليب" width="300" height="200" />
+        <p>قوام كريمي وطعم معتدل يناسب كل الأذواق.</p>
+        <p>السعر: 5.00 د.إ (مثال)</p>
+      </article>
+
+      <!-- منتج 3 -->
+      <article aria-labelledby="p3-title">
+        <h3 id="p3-title">بوكس هدايا فاخر</h3>
+        <img src="images/giftbox.jpg" alt="بوكس هدايا للشوكولاتة" width="300" height="200" />
+        <p>بوكس منسّق جاهز كهدية - مناسب للمناسبات.</p>
+        <p>السعر: 18.00 د.إ (مثال)</p>
+      </article>
+
+      <!-- ملاحظة: أضف/غيّر الصور والمسميات والأسعار كما ترغب -->
+    </section>
+
+    <!-- Section: About -->
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">من نحن</h2>
+      <p>
+        في <strong>chocoVelvet</strong> نختار أفضل أنواع الكاكاو ونصنع الشوكولاتة بحرفية
+        لضمان طعم غني وجودة عالية. نهتم بالتغليف والتوصيل للحفاظ على تجربة ممتازة لكل زبون.
+      </p>
+    </section>
+
+    <!-- Section: Order Form -->
+    <section id="order" aria-labelledby="order-heading">
+      <h2 id="order-heading">نموذج طلب الشوكولاتة</h2>
+      <p>املأ الحقول التالية لإتمام الطلب. سيتم التواصل معك لتأكيد التفاصيل.</p>
+
+      <!-- النموذج بدون CSS/JS كما طلبت -->
+      <form action="#" method="post" aria-label="نموذج طلب الشوكولاتة">
+        <!-- معلومات العميل -->
+        <fieldset>
+          <legend>معلومات العميل</legend>
+
+          <label for="customerName">الاسم الكامل <span aria-hidden="true">*</span></label><br />
+          <input id="customerName" name="customerName" type="text" placeholder="اكتب اسمك هنا" required /><br /><br />
+
+          <label for="customerPhone">رقم الهاتف <span aria-hidden="true">*</span></label><br />
+          <input id="customerPhone" name="customerPhone" type="tel" placeholder="أدخل رقم الهاتف" required /><br /><br />
+        </fieldset>
+
+        <!-- تفاصيل الطلب -->
+        <fieldset>
+          <legend>تفاصيل الطلب</legend>
+
+          <label for="chocoType">اختر نوع الشوكولاتة <span aria-hidden="true">*</span></label><br />
+          <select id="chocoType" name="chocoType" required>
+            <option value="">-- اختر النوع --</option>
+            <option value="dark">شوكولاتة داكنة</option>
+            <option value="milk">شوكولاتة بالحليب</option>
+            <option value="white">شوكولاتة بيضاء</option>
+            <option value="mix">ميكس</option>
+            <option value="box">بوكس هدايا</option>
+            <option value="custom">حسب الطلب</option>
+          </select><br /><br />
+
+          <label for="quantity">الكمية <span aria-hidden="true">*</span></label><br />
+          <input id="quantity" name="quantity" type="number" min="1" value="1" required /><br /><br />
+
+          <label for="unitPrice">السعر للوحدة (اختياري)</label><br />
+          <input id="unitPrice" name="unitPrice" type="text" placeholder="مثال: 6.00" /><br />
+          <small>* عادة يُحسب السعر آلياً عبر النظام الخلفي؛ ضع السعر فقط إذا اتفقت مع البائع.</small>
+        </fieldset>
+
+        <!-- عنوان التوصيل والمستلم -->
+        <fieldset>
+          <legend>التوصيل والمستلم</legend>
+
+          <label for="address">مكان التوصيل / العنوان <span aria-hidden="true">*</span></label><br />
+          <textarea id="address" name="address" rows="3" placeholder="اكتب المنطقة والشارع" required></textarea><br /><br />
+
+          <label for="recipientName">اسم المستلم (إن اختلف)</label><br />
+          <input id="recipientName" name="recipientName" type="text" placeholder="اسم الشخص الذي سيستلم الطلب" /><br /><br />
+
+          <label for="recipientPhone">رقم هاتف المستلم (اختياري)</label><br />
+          <input id="recipientPhone" name="recipientPhone" type="tel" placeholder="رقم هاتف المستلم" /><br /><br />
+        </fieldset>
+
+        <!-- ملاحظات وخيارات الدفع -->
+        <fieldset>
+          <legend>ملاحظات وخيارات</legend>
+
+          <label for="notes">ملاحظات إضافية (اختياري)</label><br />
+          <textarea id="notes" name="notes" rows="3" placeholder="مثال: تغليف هدية، تاريخ التوصيل المفضل"></textarea><br /><br />
+
+          <label>طريقة الدفع</label><br />
+          <input id="pay-cash" name="payment" type="radio" value="cash" checked />
+          <label for="pay-cash">الدفع عند الاستلام</label><br />
+          <input id="pay-online" name="payment" type="radio" value="online" />
+          <label for="pay-online">دفع إلكتروني</label><br /><br />
+        </fieldset>
+
+        <!-- زر الإرسال -->
+        <div>
+          <button type="submit">إرسال الطلب</button>
+          <button type="reset">إعادة تعيين النموذج</button>
+        </div>
+      </form>
+
+    </section>
+
+    <!-- Section: Contact -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">تواصل معنا</h2>
+      <address>
+        <p>الهاتف: +218 9xx xxx xxx</p>
+        <p>البريد الإلكتروني: info@chocovelvet.example</p>
+        <p>العنوان: البيضاء — ليبيا </p>
+      </address>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 chocoVelvet. كل الحقوق محفوظة.</p>
+  </footer>
+</body>
+</html>
